@@ -8,6 +8,26 @@
     --color-white: #FFFFFF;
 }
 
+ul {
+    background-color: #f0f0f0; 
+    padding: 15px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    list-style-type: none; 
+    max-width: 300px; 
+    margin: 20px auto; 
+}
+
+ul li {
+    padding: 8px;
+    border-bottom: 1px solid #ccc; 
+}
+
+ul li:last-child {
+    border-bottom: none; 
+}
+
+
 /* Estilos generales */
 * {
     margin: 0;
